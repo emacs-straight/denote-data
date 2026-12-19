@@ -1,2 +1,2 @@
 ;; Generated package description from denote-data.el  -*- mode: lisp-data; no-byte-compile: t; lexical-binding:t -*-
-(define-package "denote-data" "0.1.2.0.20261217.0" "In-memory cache for Denote" '((emacs "28.1") (denote "4.3.0")) :commit "098727c5224bda23e251a196a58ca2fd9360a42e" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/denote-data")
+(define-package "denote-data" "0.1.3.0.20261217.0" "In-memory cache for Denote" '((emacs "28.1") (denote "4.3.0")) :commit "f601d9bd188289d2762838ab7f5926fadd18b7f0" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/denote-data")
